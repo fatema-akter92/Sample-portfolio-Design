@@ -1,4 +1,4 @@
-# ✨ Sample-Portfolio design
+#  Sample-Portfolio design
 
 A modern and responsive personal portfolio website built using HTML, CSS, and JavaScript.  
 This project showcases my journey, skills, inspirations, and future goals as an aspiring web developer.
